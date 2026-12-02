@@ -1,0 +1,30 @@
+classDiagram
+    Transportmittel <|-- Auto
+    Transportmittel <|-- Flugzeug
+    Transportmittel <|-- Zug
+
+    class Transportmittel {
+        -String fahrzeugNummer [final]
+        +Transportmittel(String fahrzeugNummer)
+        +getFahrzeugNummer() String
+        +bucheFahrt(String startOrt, String zielOrt, String datum) void
+        +main(String[] args) void$
+    }
+
+    class Auto {
+        -int mietTage
+        +Auto(String fahrzeugNummer, int mietTage)
+        +bucheFahrt(String startOrt, String zielOrt, String datum) void
+    }
+
+    class Flugzeug {
+        -String klasse
+        +Flugzeug(String fahrzeugNummer, String klasse)
+        +bucheFahrt(String startOrt, String zielOrt, String datum) void
+    }
+
+    class Zug {
+        -String wagenTyp
+        +Zug(String fahrzeugNummer, String wagenTyp)
+        +bucheFahrt(String startOrt, String zielOrt, String datum) void
+    }

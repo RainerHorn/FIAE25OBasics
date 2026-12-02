@@ -7,6 +7,16 @@ public class Fahrzeug {
 	private double gewicht;
 	private long laufleistung;
 	
+	public Fahrzeug (double gewicht) {
+		this.gewicht=gewicht;
+	}
+	
+	public Fahrzeug (double gewicht, long laufleistung) {
+		this.gewicht=gewicht;
+		this.laufleistung=laufleistung;
+	}
+	public Fahrzeug(){};
+	
 	public double getGewicht() {
 		return gewicht;
 	}
